@@ -1,6 +1,7 @@
 
 could not load the "libmcount-dynamic.so" dynamically.
 
+"""
 uftrace: FIND EXECUTABLE FILE PATH : /home/m/git/uftrace/hello
 uftrace: removing uftrace.data.old directory
 uftrace: skipping perf event due to error: Permission denied
@@ -29,6 +30,6 @@ uftrace: DEBUG#2
 uftrace: [save_session] uftrace.data
 uftrace: /home/m/git/uftrace/cmd-record.c:1295:save_session_symbols
  ERROR: cannot find map files: Success
-
+"""
 
 maybe this issue cause by differently between __libc_dlopen_mode and dlopen.
