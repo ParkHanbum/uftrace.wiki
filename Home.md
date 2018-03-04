@@ -10,7 +10,7 @@ echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
 trigger must update to find absolute path of libmcount. 
 
 ```
-* could not load 'libmcount-dynamic.so' directly. we do not cause yet, but it will not work.
+* could not load 'libmcount-dynamic.so' directly. do not know why it does not working.
 ```
 Library file path : /home/m/test/uftrace/libmcount/libmcount-dynamic.so
 continue
